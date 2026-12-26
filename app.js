@@ -534,6 +534,22 @@ const CHART_METRICS = {
   bsr:     { label: '小类BSR',  fmt: v => '#' + Math.round(v).toLocaleString(), tick: v => v >= 10000 ? (v / 1000).toFixed(0) + 'k' : String(Math.round(v)) },
   stock:   { label: '库存',     fmt: v => v + ' 件', tick: v => v >= 1000 ? (v / 1000).toFixed(1) + 'k' : String(Math.round(v)) }
 };
+/* 曲线视图的商品简图：当天记录优先，近 14 天历史兜底，最后才用商品清单里的图 */
+function chartProductImage(p) {
+  const img = (todayData()[p.asin] || {}).image || p.image;
+  if (img) return img;
+  for (const d of dates.slice(-14).reverse()) {
+    const r = (historyData[d] || {})[p.asin];
+    if (r && r.image) return r.image;
+  }
+  return '';
+}
+function chartImgHtml(img, cls) {
+  return img
+    ? `<img class="pimg ${cls}" src="${esc(img)}" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'pimg-ph ${cls}\\'>无图</div>'">`
+    : `<div class="pimg-ph ${cls}">无图</div>`;
+}
+
 /* 取某个商品某天的指标值；取不到就返回 null（曲线断开，绝不补零） */
 function chartValue(metric, r) {
   if (!r || r.ok === false) return null;
@@ -617,10 +633,10 @@ function bindChartHover(wrap, series, geom) {
     cross.querySelector('line').setAttribute('x1', cx);
     cross.querySelector('line').setAttribute('x2', cx);
     cross.style.display = '';
-    const items = series.map(s => ({ name: s.name, color: s.color, v: s.values[idx] }))
+    const items = series.map(s => ({ name: s.name, color: s.color, img: s.img, v: s.values[idx] }))
       .filter(t => t.v != null).sort((a, b) => b.v - a.v);
     tip.innerHTML = `<div class="ct-date">${geom.ds[idx]}</div>` + (items.length
-      ? items.map(t => `<div class="ct-row"><i style="background:${t.color}"></i><span>${esc(t.name)}</span><b>${m.fmt(t.v)}</b></div>`).join('')
+      ? items.map(t => `<div class="ct-row">${t.img ? `<img class="ct-img" src="${esc(t.img)}" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ''}<i style="background:${t.color}"></i><span>${esc(t.name)}</span><b>${m.fmt(t.v)}</b></div>`).join('')
       : '<div class="ct-row">当天无数据</div>');
     tip.classList.remove('hidden');
     tip.style.left = Math.min(Math.max(6, cx * scale + 12), Math.max(6, rect.width - 215)) + 'px';
@@ -645,6 +661,7 @@ function renderHistoryChart() {
   const list = products.filter(p => chartScope === 'all' || (chartScope === 'own' ? p.type === 'own' : p.type === 'compete'));
   const allSeries = list.map((p, i) => ({
     asin: p.asin, name: p.name || p.asin, own: p.type === 'own',
+    img: chartProductImage(p),
     color: CHART_COLORS[i % CHART_COLORS.length],
     values: ds.map(d => chartValue(chartMetric, (historyData[d] || {})[p.asin]))
   }));
@@ -663,7 +680,7 @@ function renderHistoryChart() {
     const res = svgChart(picked, ds, { width: W, height: 260, pad: { t: 14, r: 16, b: 26, l: 54 }, crosshair: true, thick: 2.2, dotR: 2.6 });
     bigGeom = res.geom;
     html += res.html
-      + `<div class="chart-legend">` + picked.map(s => `<button type="button" class="chart-legend-chip" data-rmasin="${esc(s.asin)}"><i style="background:${s.color}"></i>${esc(s.name)}<b>×</b></button>`).join('') + `</div>`
+      + `<div class="chart-legend">` + picked.map(s => `<button type="button" class="chart-legend-chip" data-rmasin="${esc(s.asin)}">${chartImgHtml(s.img, 'chart-legend-img')}<i style="background:${s.color}"></i>${esc(s.name)}<b>×</b></button>`).join('') + `</div>`
       + `<div class="chart-footnote">${chartFootnote()}</div>`;
   } else {
     html += `<div class="chart-empty">还没有选择对比商品 —— 点下面任意商品卡片的「＋ 对比」即可叠加多条曲线</div>`;
@@ -687,6 +704,7 @@ function renderHistoryChart() {
       const on = compareAsins.includes(s.asin);
       const cr = svgChart([s], ds, { width: 340, height: 96, pad: { t: 8, r: 8, b: 20, l: 44 }, thick: 1.8, dotR: 1.8 });
       html += `<div class="chart-card"><div class="chart-card-head">`
+        + chartImgHtml(s.img, 'chart-card-img')
         + `<div style="flex:1;min-width:0"><div class="chart-card-name" title="${esc(s.name)}">${esc(s.name)}</div>`
         + `<div class="chart-card-meta">${esc(s.asin)} · ${s.own ? '自有' : '竞品'}</div></div>`
         + `<div style="text-align:right"><span class="chart-card-val">${last != null ? m.fmt(last) : '—'}</span>${dTxt ? `<span class="chart-card-delta ${dCls}">${dTxt}</span>` : ''}</div>`
