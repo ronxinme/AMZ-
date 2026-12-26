@@ -206807,5 +206807,2310 @@
       "timingMs": 1704,
       "stockProbeRaw": "亚马逊加购响应原话「than the 22 available from the seller you've selected」→ 卖家可售数量就是库存"
     }
+  },
+  "2026-12-27": {
+    "B09PTH84M7": {
+      "asin": "B09PTH84M7",
+      "realAsin": "B0HKCDLNHR",
+      "title": "4-Pack Square Glass Clamps, 304 SS, Black, 1/3-1/2 Inch (LIUCHONGYANG99)",
+      "price": 37.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 39.99,
+      "unitPrice": 9.5,
+      "unitLabel": "count",
+      "savingsPct": 5,
+      "rating": 4.6,
+      "reviews": 74,
+      "bsrSmall": {
+        "rank": 31,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 157354,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "purchase_limit",
+        "qty": 100,
+        "source": "cart_probe",
+        "basis": "atc_limit",
+        "confidence": "high",
+        "note": "亚马逊自己写明的单笔限购上限 100 件（不是库存）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71wtQ4XjazL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:54:00.138Z",
+      "timingMs": 3266,
+      "stockProbeRaw": "亚马逊加购响应原话「limit of 100 per customer」（明示限购）"
+    },
+    "B0C9TCZ7WC": {
+      "asin": "B0C9TCZ7WC",
+      "realAsin": "B0CQ4MXDHK",
+      "title": "Glass Clamp－304 SS,adjustable Fits1/3 \"-1/2\"glass thickness(Black-4pcs)",
+      "price": 36.88,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 36.88,
+      "unitPrice": 9.22,
+      "unitLabel": "count",
+      "savingsPct": 22,
+      "rating": 4,
+      "reviews": 44,
+      "bsrSmall": {
+        "rank": 18,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 68319,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 22,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 22：亚马逊加购响应里原话「than the 22 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": 50,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/712eaVJo-ZL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:54:13.447Z",
+      "timingMs": 2287,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 22 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B09MYYVC3H": {
+      "asin": "B09MYYVC3H",
+      "realAsin": "B0FGGSYXTZ",
+      "title": "Muzata 4Pack Black Square Glass Clamp with Rubber Gaskets GA04 BP4",
+      "price": 26.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 26.99,
+      "unitPrice": 6.75,
+      "unitLabel": "count",
+      "savingsPct": 10,
+      "rating": 4.5,
+      "reviews": 77,
+      "bsrSmall": {
+        "rank": 67,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 244330,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 47,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 47：亚马逊加购响应里原话「than the 47 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71+VLD2nV7L._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:54:27.250Z",
+      "timingMs": 2552,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 47 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0DR8RDRFM": {
+      "asin": "B0DR8RDRFM",
+      "realAsin": "B0DWDWBL9T",
+      "title": "8 PCS Glass Railing Clamp Brushed for 5/16 \"-15/32 \"(8mm-12mm)",
+      "price": 42.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 3.9,
+      "reviews": 23,
+      "bsrSmall": {
+        "rank": 177,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 553942,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 33,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 33：亚马逊加购响应里原话「than the 33 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71u86A-GuzL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:54:40.381Z",
+      "timingMs": 2224,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 33 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0C6GK3KWB": {
+      "asin": "B0C6GK3KWB",
+      "realAsin": "B0F7G5BMK5",
+      "title": "2-Pack Square Glass Clamps, SS304, 6-12mm, Polished(LIUCHONGYANG99)",
+      "price": null,
+      "currency": null,
+      "priceSource": null,
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 1,
+      "bsrSmall": {
+        "rank": 565,
+        "label": "Fixturing Clamps"
+      },
+      "bsrLarge": {
+        "rank": 637116,
+        "label": "Industrial & Scientific"
+      },
+      "stock": {
+        "kind": "unavailable",
+        "source": "amazon_page"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Currently unavailable.",
+      "image": "https://m.media-amazon.com/images/I/71BX86nTjFL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:54:53.535Z",
+      "timingMs": 2237
+    },
+    "B09F358TBV": {
+      "asin": "B09F358TBV",
+      "realAsin": "B09F3441J1",
+      "title": "4 Pack Glass to Glass Clamp Frameless 180° Glass Railing Clamp",
+      "price": 56.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 195,
+      "bsrSmall": {
+        "rank": 25,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 58689,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 25,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 25：亚马逊加购响应里原话「than the 25 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/712ueTTROdL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:55:03.784Z",
+      "timingMs": 2245,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 25 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0F9WLV5CY": {
+      "asin": "B0F9WLV5CY",
+      "realAsin": "B0HGS3VLF6",
+      "title": "Railing Glass Clamps 4 Pack, 304 SS, Fits 5/16\"- 3/8\"-1/2\" Glass Thickness",
+      "price": 55.88,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 13.97,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 2,
+      "bsrSmall": {
+        "rank": 36,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 172428,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 51,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 51：亚马逊加购响应里原话「than the 51 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71bWliuy8XL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:55:16.795Z",
+      "timingMs": 2122,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 51 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B09PTSHFZZ": {
+      "asin": "B09PTSHFZZ",
+      "realAsin": "B0FP9QX27P",
+      "title": "Marine Grade Railing Glass to Steel Clamp, Stainless Steel 316 Bracket for Coastal Outdoor Balustrade Pool Fence (1, 180 Degree)",
+      "price": 17.5,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.4,
+      "reviews": 80,
+      "bsrSmall": {
+        "rank": 179,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 162368,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 34,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 34：亚马逊加购响应里原话「than the 34 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61lT+KR06WL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:55:30.099Z",
+      "timingMs": 2294,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 34 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0CHR9SZ8B": {
+      "asin": "B0CHR9SZ8B",
+      "realAsin": "B0HK45P597",
+      "title": "4-Pack 304 Round Glass Clamps, 1/3-1/2 Inch, Black (LIUCHONGYANG99)",
+      "price": 33.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 10,
+      "bsrSmall": {
+        "rank": 82,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 297262,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 95,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 95：亚马逊加购响应里原话「than the 95 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61W9mhKDhCL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:55:43.727Z",
+      "timingMs": 2183,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 95 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B07DDFMLG1": {
+      "asin": "B07DDFMLG1",
+      "realAsin": "B07DDFMLG1",
+      "title": "KAMTOP 8 Pack Glass Clamps, 6-7mm Adjustable 304 Stainless Steel Brackets",
+      "price": 20.79,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 22.99,
+      "unitPrice": 2.6,
+      "unitLabel": "count",
+      "savingsPct": 10,
+      "rating": 4.5,
+      "reviews": 163,
+      "bsrSmall": {
+        "rank": 167,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 533376,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 4,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 4 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/614N8TvD2bL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:55:56.750Z",
+      "timingMs": 2154
+    },
+    "B0CCRTKXXQ": {
+      "asin": "B0CCRTKXXQ",
+      "realAsin": "B0CCRX7M35",
+      "title": "2-Pack 304 Glass Clamps, 8-12mm, Black, 0-Degree(LIUCHONGYANG99)",
+      "price": 19.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4,
+      "reviews": 1,
+      "bsrSmall": {
+        "rank": 1569,
+        "label": "Hardware Brackets"
+      },
+      "bsrLarge": {
+        "rank": 155123,
+        "label": "Industrial & Scientific"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 54,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 54：亚马逊加购响应里原话「than the 54 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/51gEnANou+L._AC_SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:56:07.048Z",
+      "timingMs": 2294,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 54 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0CD8B2D38": {
+      "asin": "B0CD8B2D38",
+      "realAsin": "B0F9NKHVTW",
+      "title": "2 Pack Black Railing Glass to Glass Clamp, 180 Degrees Double Sided Clip Fit for 3/8\"-1/2\"(10mm-13mm) Thinkness Balustrade, SST304 Railing Holder for Fence, Balcony Deck, Indoor & Outdoor",
+      "price": 19.59,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 19.59,
+      "unitPrice": 9.8,
+      "unitLabel": "count",
+      "savingsPct": 20,
+      "rating": 4.7,
+      "reviews": 30,
+      "bsrSmall": {
+        "rank": 79,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 104113,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 14,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 14 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/71phGWqP07L._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:56:20.380Z",
+      "timingMs": 2232
+    },
+    "B0CN71KT1G": {
+      "asin": "B0CN71KT1G",
+      "realAsin": "B0D4QZ47ZB",
+      "title": "Muzata 2Pack Black Glass Railing Clamp 90 Degrees Wall-to-glass GA09 BB4",
+      "price": 21.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 21.99,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 17,
+      "rating": 4.5,
+      "reviews": 37,
+      "bsrSmall": {
+        "rank": 100,
+        "label": "Fixturing Clamps"
+      },
+      "bsrLarge": {
+        "rank": 133704,
+        "label": "Industrial & Scientific"
+      },
+      "stock": {
+        "kind": "purchase_limit",
+        "qty": 30,
+        "source": "cart_probe",
+        "basis": "atc_limit",
+        "confidence": "high",
+        "note": "亚马逊自己写明的单笔限购上限 30 件（不是库存）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71EvD9c80VL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:56:30.673Z",
+      "timingMs": 2288,
+      "stockProbeRaw": "亚马逊加购响应原话「limit of 30 per customer」（明示限购）"
+    },
+    "B0C743SY46": {
+      "asin": "B0C743SY46",
+      "realAsin": "B0C742XJ4V",
+      "title": "2-Pack 316 Cylindrical Glass Clamps, 8-17.52mm, Black (LIUCHONGYANG99)",
+      "price": 19.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 10,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 3,
+      "bsrSmall": {
+        "rank": 214,
+        "label": "Fixturing Clamps"
+      },
+      "bsrLarge": {
+        "rank": 259779,
+        "label": "Industrial & Scientific"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 7,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 7 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/61fpxRvvoNL._AC_SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:56:44.127Z",
+      "timingMs": 2587
+    },
+    "B07L8LDSQD": {
+      "asin": "B07L8LDSQD",
+      "realAsin": "B0H598NZ15",
+      "title": "Stainless Steel Glass Clamp Standoffs Round Large Heavy Duty 2 inches - Inline Design (Pack of 2) (Satin Stainless Steel)",
+      "price": 59.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 30,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 32,
+      "bsrSmall": {
+        "rank": 179,
+        "label": "Standoffs"
+      },
+      "bsrLarge": {
+        "rank": 349902,
+        "label": "Industrial & Scientific"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 999,
+        "source": "cart_probe",
+        "basis": "probe_ge",
+        "confidence": "high",
+        "note": "库存 ≥ 999（加购 999 件被亚马逊接受）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61CxZ8l3a8L._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:56:54.347Z",
+      "timingMs": 2216,
+      "stockProbeRaw": "可接受 999 件，实际库存 ≥ 999"
+    },
+    "B099WTYMM6": {
+      "asin": "B099WTYMM6",
+      "realAsin": "B0F292HWRB",
+      "title": "4 Pack Marine-Grade SS316 Solid Heavy Duty Glass Railing Standoff",
+      "price": 65.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 16.5,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 45,
+      "bsrSmall": {
+        "rank": 350,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 255802,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 8,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 8 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/71W9ckJ30gL._SL1493_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:57:07.250Z",
+      "timingMs": 2173
+    },
+    "B0CJ8MH322": {
+      "asin": "B0CJ8MH322",
+      "realAsin": "B0CJ6FTGMK",
+      "title": "42-Inch Glass Railing Corner Post, 50mm, Black (LIUCHONGYANG99)",
+      "price": 59.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.7,
+      "reviews": 9,
+      "bsrSmall": {
+        "rank": 388,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 276787,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 32,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 32：亚马逊加购响应里原话「than the 32 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71IHqwQDRGL._SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:57:17.389Z",
+      "timingMs": 2135,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 32 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0CBKGVZSW": {
+      "asin": "B0CBKGVZSW",
+      "realAsin": "B0HTTBZC5J",
+      "title": "Glass Railing Post, No-Drill Glass Railing System with Spigot Slots & Base, Heavy-Duty 304 Stainless Steel Clamp for Deck Balusters, Balcony, Patio, Stairs, Black 24in Mid Post",
+      "price": 34.95,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 36.79,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 5,
+      "rating": 4.6,
+      "reviews": 79,
+      "bsrSmall": {
+        "rank": 60,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 91663,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 64,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 64：亚马逊加购响应里原话「than the 64 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/7193Kpw9qxL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:57:31.120Z",
+      "timingMs": 2569,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 64 available from the seller you've selected」→ 卖家可售数量就是库存",
+      "stockProbeVariantAsin": "B0FWCLYN9G"
+    },
+    "B0C558XRTP": {
+      "asin": "B0C558XRTP",
+      "realAsin": "B0HNVVGX58",
+      "title": "1-Pack 110cm 304 Glass Railing Post, Silver (LIUCHONGYANG99)",
+      "price": 74.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.8,
+      "reviews": 12,
+      "bsrSmall": {
+        "rank": 1000,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 636427,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 46,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 46：亚马逊加购响应里原话「than the 46 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/51S95elx6BL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:57:44.191Z",
+      "timingMs": 2159,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 46 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B08FB3FLF2": {
+      "asin": "B08FB3FLF2",
+      "realAsin": "B08FB3FLF2",
+      "title": "Glass Railing Post Glass Balustrade Railing Post Stainless Steel Railing Fence Pole Handrail Garden Fencing 43\" End Post",
+      "price": 39.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 5,
+      "bsrSmall": {
+        "rank": 234,
+        "label": "Decking Posts"
+      },
+      "bsrLarge": {
+        "rank": 1237803,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 187,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 187：亚马逊加购响应里原话「than the 187 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61d94IZ2w-L._SL1000_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:57:57.132Z",
+      "timingMs": 2090,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 187 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B08FB3987P": {
+      "asin": "B08FB3987P",
+      "realAsin": "B08FB3987P",
+      "title": "Glass Railing Post Glass Balustrade Railing Post Stainless Steel Railing Fence Pole Handrail Garden Fencing 35\" Middle Post",
+      "price": 39.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.8,
+      "reviews": 10,
+      "bsrSmall": {
+        "rank": 885,
+        "label": "Decking"
+      },
+      "bsrLarge": {
+        "rank": 1280894,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 192,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 192：亚马逊加购响应里原话「than the 192 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61d94IZ2w-L._SL1000_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:58:10.002Z",
+      "timingMs": 2118,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 192 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0C8B1XNTD": {
+      "asin": "B0C8B1XNTD",
+      "realAsin": "B0C8SQD2MQ",
+      "title": "Glass Railing Post, Silvery 304 Stainless Steel Clamp Post Balustrade Railing, Mid Post Railing Fence Pole Handrail Garden Fencing (Mid Post, 43.3\" H)",
+      "price": 44.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": null,
+      "reviews": null,
+      "bsrSmall": {
+        "rank": 1680,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 1010446,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 177,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 177：亚马逊加购响应里原话「than the 177 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/41ZFXOLex5L._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:58:22.822Z",
+      "timingMs": 1859,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 177 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0HJQQ59K7": {
+      "asin": "B0HJQQ59K7",
+      "realAsin": "B0HJQKL5JB",
+      "title": "Pack of 4, 304 Stainless Steel Standoff Screws, Wall Sign Standoff Mounting Hardware Advertising Glass Standoff for Acrylic Picture Frame",
+      "price": 19.9,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 4.98,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": null,
+      "reviews": null,
+      "bsrSmall": null,
+      "bsrLarge": null,
+      "stock": {
+        "kind": "stock",
+        "qty": 50,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 50：亚马逊加购响应里原话「than the 50 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61dM8sLPQUL._SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:58:35.824Z",
+      "timingMs": 2088,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 50 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0HHXD8SHF": {
+      "asin": "B0HHXD8SHF",
+      "realAsin": "B0HHXPSS1W",
+      "title": "38in Side Mount Stair Railing Posts, 270° Adjustable 4-Pack(LIUCHONGYANG99)",
+      "price": 99.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 1,
+      "bsrSmall": {
+        "rank": 165,
+        "label": "Decking Posts"
+      },
+      "bsrLarge": {
+        "rank": 968415,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 32,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 32：亚马逊加购响应里原话「than the 32 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61kPwu128QL._SL1313_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:58:48.453Z",
+      "timingMs": 2277,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 32 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0HFWLCSCS": {
+      "asin": "B0HFWLCSCS",
+      "realAsin": "B0HFWD3VHS",
+      "title": "Parallel Deck Railing Bracket 2-Pack, 201 SS 2x4, Black, LIUCHONGYANG99",
+      "price": 39.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 20,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 1,
+      "bsrSmall": null,
+      "bsrLarge": null,
+      "stock": {
+        "kind": "stock",
+        "qty": 100,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 100：亚马逊加购响应里原话「than the 100 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61aTGdWsCjL._SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:59:01.409Z",
+      "timingMs": 2557,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 100 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0H2PQCCVB": {
+      "asin": "B0H2PQCCVB",
+      "realAsin": "B0HW1S6VNF",
+      "title": "110cm 304 Stainless Steel Glass Railing Post, Silver (LIUCHONGYANG99)",
+      "price": 89,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": null,
+      "reviews": null,
+      "bsrSmall": {
+        "rank": 1335,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 822853,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 49,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 49：亚马逊加购响应里原话「than the 49 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61dSmPFF8TL._SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:59:13.886Z",
+      "timingMs": 2139,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 49 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0GZVRY1N6": {
+      "asin": "B0GZVRY1N6",
+      "realAsin": "B0GZVRY1N6",
+      "title": "316 Heavy-Duty Glass Clamps, 2-Pack, 16.72–21.51 mm (LIUCHONGYANG99)",
+      "price": 47.49,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 49.99,
+      "unitPrice": 23.75,
+      "unitLabel": "count",
+      "savingsPct": 5,
+      "rating": 4,
+      "reviews": 1,
+      "bsrSmall": {
+        "rank": 12215,
+        "label": "Hardware Brackets"
+      },
+      "bsrLarge": {
+        "rank": 1150951,
+        "label": "Industrial & Scientific"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 96,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 96：亚马逊加购响应里原话「than the 96 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61f99o-BlZL._AC_SL1252_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:59:26.966Z",
+      "timingMs": 2570,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 96 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0CJ6HD4R1": {
+      "asin": "B0CJ6HD4R1",
+      "realAsin": "B0CJ6FTGMK",
+      "title": "2-Pack 42-Inch Glass Railing End Posts, 50mm, Satin(LIUCHONGYANG99)",
+      "price": 82.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 41.5,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.7,
+      "reviews": 9,
+      "bsrSmall": {
+        "rank": 388,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 276787,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 18,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 18 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/7182TZEJbZL._SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:59:39.142Z",
+      "timingMs": 1751
+    },
+    "B0C93R4HL3": {
+      "asin": "B0C93R4HL3",
+      "realAsin": "B0FFMTRBVD",
+      "title": "10-Pair T316 Invisible Cable Railing Kit for 1/8\" Cable, Black",
+      "price": 19.9,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 4,
+      "bsrSmall": {
+        "rank": 1519,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 921413,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 2,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 2 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/61xsdNF9NTL._SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:59:49.492Z",
+      "timingMs": 2345
+    },
+    "B0BXD3SL7T": {
+      "asin": "B0BXD3SL7T",
+      "realAsin": "B0C2YCVGJP",
+      "title": "BLIKA 100 Pack Cable Railing Rubber Grommets for 1/8\" 5/32\" 3/16\" Cables for Metal Cable Railing Posts, 1/8\" Cable Railing Grommet, Cable Railing Protective Sleeves for Metal Posts, BL10-L",
+      "price": 29.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 29.99,
+      "unitPrice": 0.3,
+      "unitLabel": "count",
+      "savingsPct": 10,
+      "rating": 4.6,
+      "reviews": 128,
+      "bsrSmall": {
+        "rank": 111,
+        "label": "Decking & Fencing"
+      },
+      "bsrLarge": {
+        "rank": 52844,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 169,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 169：亚马逊加购响应里原话「than the 169 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": 50,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61bJodFxW8L._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T17:59:59.937Z",
+      "timingMs": 2441,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 169 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0C7PY7XR4": {
+      "asin": "B0C7PY7XR4",
+      "realAsin": "B0C7PY7XR4",
+      "title": "100pcs Cable Railing Rubber Grommets, 1/8\"5/32\"3/16\" Cable Railing Rubber Grommets Railing Protective Sleeves Cable Railing Kit for Metal Posts",
+      "price": 13.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 19,
+      "bsrSmall": {
+        "rank": 1187,
+        "label": "Grommet Kits"
+      },
+      "bsrLarge": {
+        "rank": 323776,
+        "label": "Industrial & Scientific"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 19,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 19 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/71Im5++BD-L._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:00:12.893Z",
+      "timingMs": 2054
+    },
+    "B0CM2WZVYQ": {
+      "asin": "B0CM2WZVYQ",
+      "realAsin": "B0CYBNBFXK",
+      "title": "BLIKA 20 Pack 5/16\" ID Black Cable Railing Angle Washers for Stair Ends",
+      "price": 39.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 39.99,
+      "unitPrice": 2,
+      "unitLabel": "count",
+      "savingsPct": 15,
+      "rating": 4.5,
+      "reviews": 73,
+      "bsrSmall": {
+        "rank": 52,
+        "label": "Decking & Fencing Hardware"
+      },
+      "bsrLarge": {
+        "rank": 99176,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 92,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 92：亚马逊加购响应里原话「than the 92 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61B13LIKFrL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:00:23.489Z",
+      "timingMs": 2592,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 92 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0DTT7D4ZH": {
+      "asin": "B0DTT7D4ZH",
+      "realAsin": "B0F5HPMZ3T",
+      "title": "CKE 50 Pack 3/8\" ID Black Cable Railing Angle Beveled Washers for Stairs",
+      "price": 59.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 1.2,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.3,
+      "reviews": 28,
+      "bsrSmall": {
+        "rank": 280,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 211277,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 2,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 2 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/61jao5OpN+L._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:00:36.815Z",
+      "timingMs": 2244
+    },
+    "B0CG5TXDMW": {
+      "asin": "B0CG5TXDMW",
+      "realAsin": "B0CG5RZ4LG",
+      "title": "10Pairs Black Invisible Cable Railing kit for 1/8\" Cable ，Two piece Set at Head and Tail， T316 Stainless Steel ，for Wood or Metal Post Deck Stairs Black (Rope Fixing)",
+      "price": null,
+      "currency": null,
+      "priceSource": null,
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": null,
+      "reviews": null,
+      "bsrSmall": {
+        "rank": 2319,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 1359192,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "no_offer",
+        "source": "amazon_page"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": null,
+      "image": "https://m.media-amazon.com/images/I/61b8-7qM6VL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:00:47.136Z",
+      "timingMs": 2317
+    },
+    "B0CTSVKGBP": {
+      "asin": "B0CTSVKGBP",
+      "realAsin": "B0BTYX5TP3",
+      "title": "BLIKA 10 Pack 1/8\" Invisible Cable Railing Kit, T316 Stainless Steel",
+      "price": 15.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 15.99,
+      "unitPrice": 1.6,
+      "unitLabel": "count",
+      "savingsPct": 10,
+      "rating": 4.5,
+      "reviews": 225,
+      "bsrSmall": {
+        "rank": 16,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 57823,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 68,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 68：亚马逊加购响应里原话「than the 68 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61qhYE3Su3L._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:00:57.566Z",
+      "timingMs": 2430,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 68 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B08DMYCXYR": {
+      "asin": "B08DMYCXYR",
+      "realAsin": "B0FJRT3WNM",
+      "title": "[Patent] Muzata 20Pack Black Cable Railing Tensioner & Terminal CR26",
+      "price": 39.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 39.99,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 5,
+      "rating": 4.3,
+      "reviews": 123,
+      "bsrSmall": {
+        "rank": 236,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 189477,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "purchase_limit",
+        "qty": 30,
+        "source": "cart_probe",
+        "basis": "atc_limit",
+        "confidence": "high",
+        "note": "亚马逊自己写明的单笔限购上限 30 件（不是库存）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61w0sIyBJOL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:01:10.958Z",
+      "timingMs": 2425,
+      "stockProbeRaw": "亚马逊加购响应原话「limit of 30 per customer」（明示限购）"
+    },
+    "B07RJPXN29": {
+      "asin": "B07RJPXN29",
+      "realAsin": "B0H5HGYRCR",
+      "title": "[Patent]Muzata 20Pack Cable Railing Hardware Invisible Tensioner CR36",
+      "price": 39.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 45.99,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 13,
+      "rating": 4.6,
+      "reviews": 52,
+      "bsrSmall": {
+        "rank": 573,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 384517,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "purchase_limit",
+        "qty": 60,
+        "source": "cart_probe",
+        "basis": "atc_limit",
+        "confidence": "high",
+        "note": "亚马逊自己写明的单笔限购上限 60 件（不是库存）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61s+YJqXOjL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:01:24.096Z",
+      "timingMs": 2301,
+      "stockProbeRaw": "亚马逊加购响应原话「limit of 60 per customer」（明示限购）"
+    },
+    "B0CDNXTH6F": {
+      "asin": "B0CDNXTH6F",
+      "realAsin": "B0CDNNT3P5",
+      "title": "Handrail Brackets for Adjustable Staircase Stair Railing Brackets with Screws (Plane, Silvery)",
+      "price": 25.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.2,
+      "reviews": 21,
+      "bsrSmall": {
+        "rank": 246,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 782465,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 1,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 1 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/61Cxi1d0DLL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:01:37.208Z",
+      "timingMs": 2233
+    },
+    "B0CTHYM9WT": {
+      "asin": "B0CTHYM9WT",
+      "realAsin": "B0HH6HYHV1",
+      "title": "khtumeware 6 Pack 3 Inch Matte Black Hand Rail Bracket Heavy Duty Hardware for Stairways, Home or Office Stair Support Handrail Brackets",
+      "price": 13.89,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 14.89,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 7,
+      "rating": 4.6,
+      "reviews": 633,
+      "bsrSmall": {
+        "rank": 2,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 14783,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 999,
+        "source": "cart_probe",
+        "basis": "probe_ge",
+        "confidence": "high",
+        "note": "库存 ≥ 999（加购 999 件被亚马逊接受）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": 400,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61B9OOwLXFL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:01:47.492Z",
+      "timingMs": 2279,
+      "stockProbeRaw": "可接受 999 件，实际库存 ≥ 999"
+    },
+    "B09CTM3XFN": {
+      "asin": "B09CTM3XFN",
+      "realAsin": "B0G6DGD8QH",
+      "title": "Square Handrail Brackets for Staircase Stair Railing Brackets with Screws (Pack of 5) (Textured Black)",
+      "price": 46.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 9.4,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.7,
+      "reviews": 105,
+      "bsrSmall": {
+        "rank": 28,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 134095,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 153,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 153：亚马逊加购响应里原话「than the 153 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61IoL70GtgL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:02:00.392Z",
+      "timingMs": 2219,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 153 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0DHDJGGK4": {
+      "asin": "B0DHDJGGK4",
+      "realAsin": "B0DHF432S2",
+      "title": "Stainless Steel Handrail Bracket Square for Flat/Curved Bottom Tube Slim Adjustable (Black Matte Powder Coat)",
+      "price": null,
+      "currency": null,
+      "priceSource": null,
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.2,
+      "reviews": 96,
+      "bsrSmall": {
+        "rank": 168,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 536280,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "unavailable",
+        "source": "amazon_page"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Currently unavailable.",
+      "image": "https://m.media-amazon.com/images/I/51tYsBOkOIL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:02:13.870Z",
+      "timingMs": 2489
+    },
+    "B0CP6DC616": {
+      "asin": "B0CP6DC616",
+      "realAsin": "B0CWWVSM7Y",
+      "title": "Stainless Steel Handrail Wall Bracket Square Slim by Inline Design (Matte Black Powder Coat)",
+      "price": 21.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 26.99,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 19,
+      "rating": 5,
+      "reviews": 1,
+      "bsrSmall": {
+        "rank": 198,
+        "label": "Stair Brackets"
+      },
+      "bsrLarge": {
+        "rank": 547889,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 443,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 443：亚马逊加购响应里原话「than the 443 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/516NNAk8KlL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:02:23.905Z",
+      "timingMs": 2031,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 443 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0CCCGSF3B": {
+      "asin": "B0CCCGSF3B",
+      "realAsin": "B0HP671H2Y",
+      "title": "Cable Railing Posts, 36-Inch, Black, 2-Pack（Middle Post)",
+      "price": 79.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 3,
+      "bsrSmall": {
+        "rank": 257,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 201845,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 46,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 46：亚马逊加购响应里原话「than the 46 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61ixp74RJ+L._SL1315_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:02:36.773Z",
+      "timingMs": 2021,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 46 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0DWF8C78X": {
+      "asin": "B0DWF8C78X",
+      "realAsin": "B0HX3581JF",
+      "title": "CKE T-Drilled Corner Post Cable Railing, Three Sides T-Drilled 36\" Cable Railing Corner Post (Post 35\"x2\"x2\") with Cable Grommets, 90° Black Finish Stainless Steel Corner Post for Indoor Outdoor, CP02",
+      "price": 72.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 72.99,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 20,
+      "rating": 3.8,
+      "reviews": 7,
+      "bsrSmall": {
+        "rank": 84,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 107371,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 3,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 3 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/71lRn6erWSL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:02:50.272Z",
+      "timingMs": 2451
+    },
+    "B0F1XJHR43": {
+      "asin": "B0F1XJHR43",
+      "realAsin": "B0DYK25X7G",
+      "title": "BLIKA 36\" Cable Railing Corner Post, 304 Stainless Steel, 2-Side Drilled Adjustable Top Corner Post, Surface Mount Matte Black Cable Railing System Corner Post",
+      "price": 53.991,
+      "currency": "USD",
+      "priceSource": "cart_form",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 4,
+      "bsrSmall": {
+        "rank": 361,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 263924,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 1,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 1 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/612T1glFBIL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:03:00.155Z",
+      "timingMs": 1879
+    },
+    "B0CNT9MNT2": {
+      "asin": "B0CNT9MNT2",
+      "realAsin": "B0CNT9MNT2",
+      "title": "SS316 Cable Railing Stair Post 36\" (Post 35\"x2\"x2\") for Coastal Lake, 33°Drilled Railing Post with Cable Grommets Fit for 28-38° Stairway, Adjustable Top Stainless Steel Black Finish Deck Post",
+      "price": null,
+      "currency": null,
+      "priceSource": null,
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 2,
+      "bsrSmall": {
+        "rank": 1958,
+        "label": "Decking Railings"
+      },
+      "bsrLarge": {
+        "rank": 1160298,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "unavailable",
+        "source": "amazon_page"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Currently unavailable.",
+      "image": "https://m.media-amazon.com/images/I/71+7V7TrzUL._SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:03:10.515Z",
+      "timingMs": 2356
+    },
+    "B0D1MNYY3P": {
+      "asin": "B0D1MNYY3P",
+      "realAsin": "B0D1MY83L2",
+      "title": "4-Pcs Adjustable Metal Furniture Legs for Cabinets, 10-17 Inch",
+      "price": 36.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 9.25,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 5,
+      "reviews": 5,
+      "bsrSmall": {
+        "rank": 3594,
+        "label": "Furniture Legs"
+      },
+      "bsrLarge": {
+        "rank": 1077254,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 6,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Only 6 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/61Wo4ClzmkL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:03:20.691Z",
+      "timingMs": 2172
+    },
+    "B0D2NJ1JF7": {
+      "asin": "B0D2NJ1JF7",
+      "realAsin": "B0D2NVKPGY",
+      "title": "4 Pcs Adjustable Bed Center Support Legs 7.08-12.2 inch for Bed Frame/Bed Center Slat, Metal Adjustable Furniture Legs for Bed/Cabinet/Sofa/Dresser/Couch/Table, Heavy Bed Legs Replacement",
+      "price": 26.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 561,
+      "bsrSmall": {
+        "rank": 4,
+        "label": "Furniture Legs"
+      },
+      "bsrLarge": {
+        "rank": 6026,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "purchase_limit",
+        "qty": 10,
+        "source": "cart_probe",
+        "basis": "atc_limit",
+        "confidence": "high",
+        "note": "亚马逊自己写明的单笔限购上限 10 件（不是库存）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71TRD4PkD+L._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:03:31.015Z",
+      "timingMs": 2320,
+      "stockProbeRaw": "亚马逊加购响应原话「limit of 10 per customer」（明示限购）"
+    },
+    "B0CYPLTJF9": {
+      "asin": "B0CYPLTJF9",
+      "realAsin": "B0BX5KMXVD",
+      "title": "6 Pcs Adjustable Height Bed Support Legs for Bed Frame/Bed Center Slat, Metal Adjustable Furniture Legs 7.08-12.2 inch for Bed/Sofa/Cabinet/Couch/Dresser/Table, Heavy Bed Legs Replacement",
+      "price": 33.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 5.67,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.6,
+      "reviews": 797,
+      "bsrSmall": {
+        "rank": 9,
+        "label": "Furniture Legs"
+      },
+      "bsrLarge": {
+        "rank": 8709,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "purchase_limit",
+        "qty": 10,
+        "source": "cart_probe",
+        "basis": "atc_limit",
+        "confidence": "high",
+        "note": "亚马逊自己写明的单笔限购上限 10 件（不是库存）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/711LQxvzccL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:03:44.483Z",
+      "timingMs": 2451,
+      "stockProbeRaw": "亚马逊加购响应原话「limit of 10 per customer」（明示限购）"
+    },
+    "B0BQCB7QTK": {
+      "asin": "B0BQCB7QTK",
+      "realAsin": "B0B7NVKQNS",
+      "title": "Metal Adjustable Furniture Legs 7-12.6 inch, Wlrrcwdttc Bed Support Legs Adjustable Height Cabinet Legs for Bed Frame/Sofa/Dresser/Couch/Chair/Table,Bed Replacement Legs Bed Center Slats Legs Set of 4",
+      "price": 26.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 6.75,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 612,
+      "bsrSmall": {
+        "rank": 84,
+        "label": "Furniture Legs"
+      },
+      "bsrLarge": {
+        "rank": 39740,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "purchase_limit",
+        "qty": 10,
+        "source": "cart_probe",
+        "basis": "atc_limit",
+        "confidence": "high",
+        "note": "亚马逊自己写明的单笔限购上限 10 件（不是库存）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71NuWDWqvTL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:03:57.688Z",
+      "timingMs": 2196,
+      "stockProbeRaw": "亚马逊加购响应原话「limit of 10 per customer」（明示限购）"
+    },
+    "B0G64VRVWK": {
+      "asin": "B0G64VRVWK",
+      "realAsin": "B0G64VRVWK",
+      "title": "Stainless Steel Cutting Board, Scratch-Resistant, 14 x 11 Inch",
+      "price": null,
+      "currency": null,
+      "priceSource": null,
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.1,
+      "reviews": 11,
+      "bsrSmall": {
+        "rank": 8537,
+        "label": "Cutting Boards"
+      },
+      "bsrLarge": {
+        "rank": 685687,
+        "label": "Kitchen & Dining"
+      },
+      "stock": {
+        "kind": "unavailable",
+        "source": "amazon_page"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "Currently unavailable.",
+      "image": "https://m.media-amazon.com/images/I/71ow27F1myL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:04:10.859Z",
+      "timingMs": 2169
+    },
+    "B0DQG2VHKJ": {
+      "asin": "B0DQG2VHKJ",
+      "realAsin": "B0HTV3MFQR",
+      "title": "Titanium Cutting Board for Kitchen Titanium/PP Cutting Board Sets 16\" x 11\"",
+      "price": 27.98,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 38.99,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 28,
+      "rating": 4.4,
+      "reviews": 8555,
+      "bsrSmall": {
+        "rank": 1,
+        "label": "Chopping Board Sets"
+      },
+      "bsrLarge": {
+        "rank": 5,
+        "label": "Handmade Products"
+      },
+      "stock": {
+        "kind": "purchase_limit",
+        "qty": 15,
+        "source": "cart_probe",
+        "basis": "atc_limit",
+        "confidence": "high",
+        "note": "亚马逊自己写明的单笔限购上限 15 件（不是库存）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/71C1ePIroyL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:04:21.143Z",
+      "timingMs": 2279,
+      "stockProbeRaw": "亚马逊加购响应原话「limit of 15 per customer」（明示限购）"
+    },
+    "B0DXN467TJ": {
+      "asin": "B0DXN467TJ",
+      "realAsin": "B0GHMJTJFC",
+      "title": "Stainless Steel Cutting Board, Double-Sided 304 Steel & PP, 16\" x 11\"",
+      "price": 17.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 0.75,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.5,
+      "reviews": 671,
+      "bsrSmall": {
+        "rank": 197,
+        "label": "Cutting Boards"
+      },
+      "bsrLarge": {
+        "rank": 13813,
+        "label": "Kitchen & Dining"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 2,
+        "source": "amazon_page",
+        "note": "亚马逊页面原话「Only N left in stock」"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": 2000,
+      "availabilityText": "Only 2 left in stock - order soon.",
+      "image": "https://m.media-amazon.com/images/I/81p9DRRIfzL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:04:34.290Z",
+      "timingMs": 2301
+    },
+    "B0FY1LFT58": {
+      "asin": "B0FY1LFT58",
+      "realAsin": "B0FY1LFT58",
+      "title": "3-in-1 Foot Callus Remover, Stainless Steel Pedicure File",
+      "price": 9.9,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.3,
+      "reviews": 27,
+      "bsrSmall": {
+        "rank": 272,
+        "label": "Foot Files"
+      },
+      "bsrLarge": {
+        "rank": 98178,
+        "label": "Beauty & Personal Care"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 595,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 595：亚马逊加购响应里原话「than the 595 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": 100,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/51iBOP4H0ZL._AC_SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:04:44.518Z",
+      "timingMs": 2224,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 595 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B002YI1ZF0": {
+      "asin": "B002YI1ZF0",
+      "realAsin": "B0HMZTJ2FW",
+      "title": "PedEgg Foot File, Painless Callus Remover, Mess-Free, As Seen on TV",
+      "price": 9.97,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": null,
+      "rating": 4.6,
+      "reviews": 9768,
+      "bsrSmall": {
+        "rank": 16,
+        "label": "Foot Files"
+      },
+      "bsrLarge": {
+        "rank": 5406,
+        "label": "Beauty & Personal Care"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 999,
+        "source": "cart_probe",
+        "basis": "probe_ge",
+        "confidence": "high",
+        "note": "库存 ≥ 999（加购 999 件被亚马逊接受）"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61Ff1dAPYzL._AC_SL1500_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:04:58.174Z",
+      "timingMs": 2570,
+      "stockProbeRaw": "可接受 999 件，实际库存 ≥ 999"
+    },
+    "B09BNYF1G7": {
+      "asin": "B09BNYF1G7",
+      "realAsin": "B09BNYF1G7",
+      "title": "Egg Shaped Pedicure Ergonomic Foot File and Callus Remover Best Foot Care Tool Remove Dead Skin As Seen on TV",
+      "price": 9.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": null,
+      "unitPrice": 9.99,
+      "unitLabel": "count",
+      "savingsPct": null,
+      "rating": 4.1,
+      "reviews": 34,
+      "bsrSmall": {
+        "rank": 651,
+        "label": "Foot Files"
+      },
+      "bsrLarge": {
+        "rank": 234564,
+        "label": "Beauty & Personal Care"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 95,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 95：亚马逊加购响应里原话「than the 95 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/51DfDMwYdsL._AC_SL1000_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:05:11.287Z",
+      "timingMs": 2149,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 95 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0HCJ7YBCS": {
+      "asin": "B0HCJ7YBCS",
+      "realAsin": "B0HCJ7YBCS",
+      "title": "5-in-1 Detachable Makeup Brush Set, Travel Foundation Brush Kit",
+      "price": 14.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 16.99,
+      "unitPrice": 14.99,
+      "unitLabel": "count",
+      "savingsPct": 12,
+      "rating": 4.5,
+      "reviews": 6,
+      "bsrSmall": {
+        "rank": 427,
+        "label": "Foundation Brushes"
+      },
+      "bsrLarge": {
+        "rank": 288277,
+        "label": "Beauty & Personal Care"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 172,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 172：亚马逊加购响应里原话「than the 172 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61eRT6DR3jL._SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:05:24.716Z",
+      "timingMs": 2354,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 172 available from the seller you've selected」→ 卖家可售数量就是库存"
+    },
+    "B0FWXX853G": {
+      "asin": "B0FWXX853G",
+      "realAsin": "B0FT3C5GJ4",
+      "title": "2-Pcs Magnetic Push-to-Open Cabinet Latches, Gold",
+      "price": 7.99,
+      "currency": "USD",
+      "priceSource": "buybox_json",
+      "listPrice": 9.99,
+      "unitPrice": null,
+      "unitLabel": null,
+      "savingsPct": 20,
+      "rating": null,
+      "reviews": null,
+      "bsrSmall": {
+        "rank": 684,
+        "label": "Cabinet & Furniture Latches"
+      },
+      "bsrLarge": {
+        "rank": 389482,
+        "label": "Tools & Home Improvement"
+      },
+      "stock": {
+        "kind": "stock",
+        "qty": 22,
+        "source": "cart_probe",
+        "basis": "atc_seller_available",
+        "confidence": "high",
+        "note": "库存 22：亚马逊加购响应里原话「than the 22 available from the seller you've selected」—— 卖家可售数量"
+      },
+      "purchaseLimit": null,
+      "boughtPastMonth": null,
+      "availabilityText": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/61gL6TELnaL._AC_SL1254_.jpg",
+      "ok": true,
+      "error": null,
+      "captcha": false,
+      "source": "direct",
+      "fetchedAt": "2026-12-26T18:05:37.450Z",
+      "timingMs": 1881,
+      "stockProbeRaw": "亚马逊加购响应原话「than the 22 available from the seller you've selected」→ 卖家可售数量就是库存"
+    }
   }
 }
