@@ -24,6 +24,13 @@ let products = [], historyData = {}, summary = {};
 let curShop = 'all', curStatus = 'all', histRange = 30;
 let expanded = new Set(), prodExpanded = new Set(), histExpanded = new Set();
 let todayKey = null, dates = [];
+/* 历史对比的视图状态（存浏览器，刷新后保持） */
+let histView = localStorage.getItem('tracker_hist_view') || 'table';
+let chartMetric = localStorage.getItem('tracker_chart_metric') || 'price';
+let chartScope = localStorage.getItem('tracker_chart_scope') || 'all';
+let compareAsins = [];   // 叠加对比中选中的商品 ASIN
+const CHART_COLORS = ['#1d5c4d', '#c0392b', '#2563eb', '#d97706', '#7c3aed', '#0891b2',
+  '#db2777', '#65a30d', '#ea580c', '#4f46e5', '#0d9488', '#b91c1c'];
 
 async function sha256(text) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
@@ -467,6 +474,11 @@ function histAvailableWidth() {
 }
 
 function renderHistory() {
+  if (histView === 'chart') { renderHistoryChart(); return; }
+  renderHistoryTable();
+}
+
+function renderHistoryTable() {
   let ds = dates.slice(-histRange);
   const tomorrow = new Date((ds.length ? ds[ds.length - 1] : todayKey) + 'T00:00:00Z');
   tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
@@ -508,6 +520,197 @@ function renderHistory() {
   $('historyTable').innerHTML = html;
   $('historyTable').querySelectorAll('[data-htoggle]').forEach(el => el.onclick = () => {
     const id = el.dataset.htoggle; histExpanded.has(id) ? histExpanded.delete(id) : histExpanded.add(id); renderHistory();
+  });
+}
+
+/* ==================== 历史对比 · 曲线视图 ====================
+   纯 SVG 手绘，不依赖任何外部图表库 / CDN —— GitHub Pages 离线可用。
+   两种呈现：①「单品趋势」每个商品一张小图，28 个商品一眼扫完；
+             ②「叠加对比」把挑中的商品画在同一张大图上，方便自家 vs 竞品直接比。 */
+const CHART_METRICS = {
+  price:   { label: '售价',     fmt: v => '$' + v.toFixed(2), tick: v => '$' + v.toFixed(v < 10 ? 1 : 0) },
+  rating:  { label: '星级',     fmt: v => '★' + v.toFixed(1), tick: v => v.toFixed(1) },
+  reviews: { label: '评论数',   fmt: v => v.toLocaleString(), tick: v => v >= 1000 ? (v / 1000).toFixed(1) + 'k' : String(Math.round(v)) },
+  bsr:     { label: '小类BSR',  fmt: v => '#' + Math.round(v).toLocaleString(), tick: v => v >= 10000 ? (v / 1000).toFixed(0) + 'k' : String(Math.round(v)) },
+  stock:   { label: '库存',     fmt: v => v + ' 件', tick: v => v >= 1000 ? (v / 1000).toFixed(1) + 'k' : String(Math.round(v)) }
+};
+/* 取某个商品某天的指标值；取不到就返回 null（曲线断开，绝不补零） */
+function chartValue(metric, r) {
+  if (!r || r.ok === false) return null;
+  switch (metric) {
+    case 'price':   return r.priceVoided ? null : (r.price != null ? r.price : null);
+    case 'rating':  return r.rating != null ? r.rating : null;
+    case 'reviews': return r.reviews != null ? r.reviews : null;
+    case 'bsr':     return r.bsrSmall && r.bsrSmall.rank != null ? r.bsrSmall.rank : null;
+    case 'stock': {
+      /* 只画可确定数量的真实库存：限购是购买上限、不是库存，绝不能画进库存曲线；
+         ≥999 是下界值，画成实心点会误导，同样排除。 */
+      const s = r.stock || {};
+      return s.kind === 'stock' && s.qty != null && !s.ge ? s.qty : null;
+    }
+    default: return null;
+  }
+}
+
+function svgChart(series, ds, opts) {
+  const W = opts.width, H = opts.height;
+  const pad = opts.pad || { t: 12, r: 12, b: 24, l: 48 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  const step = ds.length > 1 ? iw / (ds.length - 1) : 0;
+  const x = i => ds.length > 1 ? pad.l + i * step : pad.l + iw / 2;
+  const vals = [];
+  for (const s of series) for (const v of s.values) if (v != null) vals.push(v);
+  if (!vals.length || !ds.length) return { html: '<div class="chart-empty">该指标在所选日期内暂无数据</div>', geom: null };
+  const vmin = Math.min(...vals), vmax = Math.max(...vals);
+  const span = vmax - vmin || (Math.abs(vmax) * 0.2 || 1);
+  let lo = vmin - span * 0.12, hi = vmax + span * 0.12;
+  if (lo < 0 && vmin >= 0) lo = 0;
+  const y = v => pad.t + ih - (v - lo) / (hi - lo) * ih;
+  const m = CHART_METRICS[chartMetric];
+  let out = `<div class="chart-wrap"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet">`;
+  for (let i = 0; i <= 4; i++) {
+    const v = lo + (hi - lo) * i / 4, yy = y(v);
+    out += `<line x1="${pad.l}" y1="${yy.toFixed(1)}" x2="${W - pad.r}" y2="${yy.toFixed(1)}" stroke="#e8eeec" stroke-width="1"/>`
+      + `<text x="${pad.l - 6}" y="${(yy + 3.5).toFixed(1)}" text-anchor="end" font-size="10" fill="#7b8a86" font-family="Consolas,monospace">${m.tick(v)}</text>`;
+  }
+  const nLab = Math.min(5, ds.length), seen = new Set();
+  for (let k = 0; k < nLab; k++) {
+    const i = nLab === 1 ? 0 : Math.round(k * (ds.length - 1) / (nLab - 1));
+    if (seen.has(i)) continue; seen.add(i);
+    out += `<text x="${x(i).toFixed(1)}" y="${H - 6}" text-anchor="${i === 0 ? 'start' : (i === ds.length - 1 ? 'end' : 'middle')}" font-size="10" fill="#7b8a86" font-family="Consolas,monospace">${ds[i].slice(5).replace('-', '/')}</text>`;
+  }
+  for (const s of series) {
+    let d = '', pen = false;
+    s.values.forEach((v, i) => {
+      if (v == null) { pen = false; return; }
+      d += (pen ? ' L' : ' M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1);
+      pen = true;
+    });
+    if (d) out += `<path d="${d.trim()}" fill="none" stroke="${s.color}" stroke-width="${opts.thick || 2}" stroke-linejoin="round" stroke-linecap="round"/>`;
+    if (opts.dots !== false) {
+      s.values.forEach((v, i) => {
+        if (v == null) return;
+        out += `<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${opts.dotR || 2.3}" fill="${s.color}" stroke="#fff" stroke-width=".7"><title>${esc(ds[i] + ' · ' + s.name + ' · ' + m.fmt(v))}</title></circle>`;
+      });
+    }
+  }
+  if (opts.crosshair) {
+    out += `<g class="chart-cross" style="display:none"><line x1="0" y1="${pad.t}" x2="0" y2="${H - pad.b}"/></g>`
+      + `<rect class="chart-hit" x="${pad.l}" y="${pad.t}" width="${iw}" height="${ih}"/>`;
+  }
+  out += '</svg><div class="chart-tip hidden"></div></div>';
+  return { html: out, geom: { W, H, pad, x, step, ds } };
+}
+
+function bindChartHover(wrap, series, geom) {
+  if (!geom) return;
+  const hit = wrap.querySelector('.chart-hit'), cross = wrap.querySelector('.chart-cross'), tip = wrap.querySelector('.chart-tip');
+  if (!hit) return;
+  const m = CHART_METRICS[chartMetric];
+  hit.addEventListener('mousemove', e => {
+    const rect = hit.getBoundingClientRect();
+    if (!rect.width) return;
+    const scale = rect.width / geom.W;
+    const mx = (e.clientX - rect.left) / scale;
+    const idx = geom.step > 0 ? Math.max(0, Math.min(geom.ds.length - 1, Math.round((mx - geom.pad.l) / geom.step))) : 0;
+    const cx = geom.x(idx);
+    cross.querySelector('line').setAttribute('x1', cx);
+    cross.querySelector('line').setAttribute('x2', cx);
+    cross.style.display = '';
+    const items = series.map(s => ({ name: s.name, color: s.color, v: s.values[idx] }))
+      .filter(t => t.v != null).sort((a, b) => b.v - a.v);
+    tip.innerHTML = `<div class="ct-date">${geom.ds[idx]}</div>` + (items.length
+      ? items.map(t => `<div class="ct-row"><i style="background:${t.color}"></i><span>${esc(t.name)}</span><b>${m.fmt(t.v)}</b></div>`).join('')
+      : '<div class="ct-row">当天无数据</div>');
+    tip.classList.remove('hidden');
+    tip.style.left = Math.min(Math.max(6, cx * scale + 12), Math.max(6, rect.width - 215)) + 'px';
+    tip.style.top = '6px';
+  });
+  hit.addEventListener('mouseleave', () => { cross.style.display = 'none'; tip.classList.add('hidden'); });
+}
+
+function chartFootnote() {
+  const ds = dates.slice(-histRange);
+  let s = `<b>口径：</b>「${CHART_METRICS[chartMetric].label}」· ${ds.length} 天（${ds[0]} ~ ${ds[ds.length - 1]}）· 断点 = 当天无记录 / 采集失败 / 该指标未取到，不补零、不插值。`;
+  if (chartMetric === 'stock') s += ' <b>「库存」只画可确定数量的真实库存；限购是购买上限、不是库存，不画进来；≥999 为下界值也不画。</b>';
+  else if (chartMetric === 'price') s += ' 已作废的异常价格不画。';
+  return s;
+}
+
+function renderHistoryChart() {
+  const ds = dates.slice(-histRange);
+  const box = $('historyChart');
+  if (!ds.length) { box.innerHTML = '<div class="chart-empty">还没有历史数据</div>'; return; }
+  const m = CHART_METRICS[chartMetric] || CHART_METRICS.price;
+  const list = products.filter(p => chartScope === 'all' || (chartScope === 'own' ? p.type === 'own' : p.type === 'compete'));
+  const allSeries = list.map((p, i) => ({
+    asin: p.asin, name: p.name || p.asin, own: p.type === 'own',
+    color: CHART_COLORS[i % CHART_COLORS.length],
+    values: ds.map(d => chartValue(chartMetric, (historyData[d] || {})[p.asin]))
+  }));
+  const valid = new Set(list.map(p => p.asin));
+  compareAsins = compareAsins.filter(a => valid.has(a));
+  const picked = compareAsins.map(a => allSeries.find(s => s.asin === a)).filter(Boolean);
+
+  let html = '', bigGeom = null;
+  html += `<div class="chart-panel"><div class="chart-panel-head">`
+    + `<span class="chart-panel-title">叠加对比</span>`
+    + `<span class="chart-panel-tip">点下方商品卡片的「＋ 对比」把曲线加到同一张图里（最多 6 条），鼠标移到图上可看当天所有数值</span>`
+    + (picked.length ? `<span class="spacer"></span><button type="button" class="btn-mini" id="btnClearCompare">清空对比</button>` : '')
+    + `</div>`;
+  if (picked.length) {
+    const W = Math.max(640, Math.min(1200, histAvailableWidth() - 24));
+    const res = svgChart(picked, ds, { width: W, height: 260, pad: { t: 14, r: 16, b: 26, l: 54 }, crosshair: true, thick: 2.2, dotR: 2.6 });
+    bigGeom = res.geom;
+    html += res.html
+      + `<div class="chart-legend">` + picked.map(s => `<button type="button" class="chart-legend-chip" data-rmasin="${esc(s.asin)}"><i style="background:${s.color}"></i>${esc(s.name)}<b>×</b></button>`).join('') + `</div>`
+      + `<div class="chart-footnote">${chartFootnote()}</div>`;
+  } else {
+    html += `<div class="chart-empty">还没有选择对比商品 —— 点下面任意商品卡片的「＋ 对比」即可叠加多条曲线</div>`;
+  }
+  html += `</div>`;
+
+  const withData = allSeries.filter(s => s.values.some(v => v != null));
+  html += `<div class="chart-panel"><div class="chart-panel-head"><span class="chart-panel-title">单品趋势</span>`
+    + `<span class="chart-panel-tip">按「${m.label}」显示 ${withData.length} 个商品，右侧为该指标最新值及相对首日的变化</span></div>`;
+  if (!withData.length) html += `<div class="chart-empty">该指标在所选日期内暂无数据</div>`;
+  else {
+    html += `<div class="chart-grid">`;
+    for (const s of withData) {
+      const first = s.values.find(v => v != null), last = [...s.values].reverse().find(v => v != null);
+      let dCls = 'flat', dTxt = '';
+      if (first != null && last != null && first !== last) {
+        if (chartMetric === 'rating') { dTxt = (last > first ? '+' : '') + (last - first).toFixed(1); }
+        else { const pct = (last - first) / Math.abs(first) * 100; dTxt = (pct > 0 ? '+' : '') + pct.toFixed(1) + '%'; }
+        dCls = last > first ? 'up' : 'down';
+      }
+      const on = compareAsins.includes(s.asin);
+      const cr = svgChart([s], ds, { width: 340, height: 96, pad: { t: 8, r: 8, b: 20, l: 44 }, thick: 1.8, dotR: 1.8 });
+      html += `<div class="chart-card"><div class="chart-card-head">`
+        + `<div style="flex:1;min-width:0"><div class="chart-card-name" title="${esc(s.name)}">${esc(s.name)}</div>`
+        + `<div class="chart-card-meta">${esc(s.asin)} · ${s.own ? '自有' : '竞品'}</div></div>`
+        + `<div style="text-align:right"><span class="chart-card-val">${last != null ? m.fmt(last) : '—'}</span>${dTxt ? `<span class="chart-card-delta ${dCls}">${dTxt}</span>` : ''}</div>`
+        + `<button type="button" class="chart-cmp-btn${on ? ' on' : ''}" data-cmpasin="${esc(s.asin)}">${on ? '✓ 已对比' : '＋ 对比'}</button>`
+        + `</div>${cr.html}</div>`;
+    }
+    html += `</div>`;
+  }
+  html += `<div class="chart-footnote">${chartFootnote()}</div></div>`;
+  box.innerHTML = html;
+
+  if (picked.length) {
+    const wrap = box.querySelector('.chart-wrap');
+    if (wrap) bindChartHover(wrap, picked, bigGeom);
+    box.querySelectorAll('[data-rmasin]').forEach(b => b.onclick = () => {
+      compareAsins = compareAsins.filter(a => a !== b.dataset.rmasin); renderHistoryChart();
+    });
+    const clr = $('btnClearCompare'); if (clr) clr.onclick = () => { compareAsins = []; renderHistoryChart(); };
+  }
+  box.querySelectorAll('[data-cmpasin]').forEach(b => b.onclick = () => {
+    const a = b.dataset.cmpasin;
+    if (compareAsins.includes(a)) compareAsins = compareAsins.filter(x => x !== a);
+    else { if (compareAsins.length >= 6) compareAsins.shift(); compareAsins.push(a); }
+    renderHistoryChart();
   });
 }
 
@@ -794,7 +997,7 @@ function activateTab(name) {
   t.classList.add('active');
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
   $('tab-' + name).classList.remove('hidden');
-  if (name === 'history') renderHistory();   // 显示后再量一次宽度，让日期列撑满
+  if (name === 'history') setHistView(histView);   // 显示后再量一次宽度，让日期列撑满
 }
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
   activateTab(t.dataset.tab);
@@ -807,6 +1010,33 @@ $('btnExpandAll').onclick = () => { owns().forEach(o => expanded.add(o.id)); ren
 $('btnCollapseAll').onclick = () => { expanded.clear(); renderToday(); };
 $('btnExpandAll2').onclick = () => { owns().forEach(o => histExpanded.add(o.id)); renderHistory(); };
 $('btnCollapseAll2').onclick = () => { histExpanded.clear(); renderHistory(); };
+
+/* 历史对比：表格 / 曲线视图切换（状态记在浏览器，刷新后保持） */
+function setHistView(v) {
+  histView = v === 'chart' ? 'chart' : 'table';
+  try { localStorage.setItem('tracker_hist_view', histView); } catch (e) {}
+  $('histViewSeg').querySelectorAll('.seg-btn').forEach(b => b.classList.toggle('active', b.dataset.hview === histView));
+  $('histChartControls').classList.toggle('hidden', histView !== 'chart');
+  $('historyChart').classList.toggle('hidden', histView !== 'chart');
+  $('historyTable').classList.toggle('hidden', histView === 'chart');
+  $('historyLegend').classList.toggle('hidden', histView === 'chart');
+  $('btnExpandAll2').classList.toggle('hidden', histView === 'chart');
+  $('btnCollapseAll2').classList.toggle('hidden', histView === 'chart');
+  renderHistory();
+}
+$('histViewSeg').querySelectorAll('.seg-btn').forEach(b => b.onclick = () => setHistView(b.dataset.hview));
+$('chartMetricSeg').querySelectorAll('.seg-btn').forEach(b => b.onclick = () => {
+  chartMetric = b.dataset.cmetric;
+  try { localStorage.setItem('tracker_chart_metric', chartMetric); } catch (e) {}
+  $('chartMetricSeg').querySelectorAll('.seg-btn').forEach(x => x.classList.toggle('active', x === b));
+  renderHistoryChart();
+});
+$('chartScopeSeg').querySelectorAll('.seg-btn').forEach(b => b.onclick = () => {
+  chartScope = b.dataset.cscope;
+  try { localStorage.setItem('tracker_chart_scope', chartScope); } catch (e) {}
+  $('chartScopeSeg').querySelectorAll('.seg-btn').forEach(x => x.classList.toggle('active', x === b));
+  renderHistoryChart();
+});
 
 /* 商品管理 */
 $('btnAddProduct').onclick = () => openProductModal(null);
@@ -822,5 +1052,9 @@ window.addEventListener('resize', () => {
   clearTimeout(rsTimer);
   rsTimer = setTimeout(() => { if (!$('tab-history').classList.contains('hidden')) renderHistory(); }, 180);
 });
+
+/* 恢复上次选中的指标 / 商品范围（视图切换由 activateTab 统一应用） */
+$('chartMetricSeg').querySelectorAll('.seg-btn').forEach(b => b.classList.toggle('active', b.dataset.cmetric === chartMetric));
+$('chartScopeSeg').querySelectorAll('.seg-btn').forEach(b => b.classList.toggle('active', b.dataset.cscope === chartScope));
 
 if (checkGate()) boot();
