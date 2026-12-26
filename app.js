@@ -53,13 +53,39 @@ $('btnLogin').onclick = async () => {
 };
 $('loginPwd').addEventListener('keydown', e => { if (e.key === 'Enter') $('btnLogin').click(); });
 
+/* 数据加载：同源优先，慢/失败自动切到 jsDelivr CDN。
+   国内直连 GitHub Pages 常只有 ~8KB/s，history.json 已 6.7MB（gzip ~700KB），
+   直连很容易卡住或超时；jsDelivr 直连快 ~15 倍且内容同源。
+   缓存版本按天变化：每天采集后能拿到新数据，同一天内不重复穿透 CDN 缓存。 */
+const DATA_CDN = 'https://cdn.jsdelivr.net/gh/ronxinme/AMZ-@main/data/';
+const DATA_VER = new Date().toISOString().slice(0, 10);
+async function loadDataJson(file) {
+  const localUrl = './data/' + file + '?v=' + DATA_VER;
+  const cdnUrl = DATA_CDN + file + '?v=' + DATA_VER;
+  const localP = fetch(localUrl).then(r => {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  });
+  try {
+    return await Promise.race([localP, new Promise((_, rej) => setTimeout(() => rej(new Error('slow')), 1500))]);
+  } catch (e) {
+    try {
+      const r = await fetch(cdnUrl);
+      if (!r.ok) throw new Error('CDN HTTP ' + r.status);
+      return await r.json();
+    } catch (e2) {
+      return await localP;
+    }
+  }
+}
+
 async function boot() {
   $('btnActions').href = REPO_URL + '/actions';
   try {
     const [p, h, s] = await Promise.all([
-      fetch('./data/products.json?_=' + Date.now()).then(r => r.json()),
-      fetch('./data/history.json?_=' + Date.now()).then(r => r.json()),
-      fetch('./data/summary.json?_=' + Date.now()).then(r => r.json()).catch(() => ({}))
+      loadDataJson('products.json'),
+      loadDataJson('history.json'),
+      loadDataJson('summary.json').catch(() => ({}))
     ]);
     products = Array.isArray(p) ? p : (p.products || []);
     historyData = h && typeof h === 'object' && !Array.isArray(h) ? h : {};
