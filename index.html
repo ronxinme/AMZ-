@@ -83,11 +83,35 @@
         <option value="9999">全部</option>
       </select>
       <span class="spacer"></span>
+      <span class="filter-label">视图：</span>
+      <div class="seg" id="histViewSeg">
+        <button type="button" class="seg-btn active" data-hview="table">📋 表格</button>
+        <button type="button" class="seg-btn" data-hview="chart">📈 曲线</button>
+      </div>
+      <span class="spacer"></span>
       <button id="btnExpandAll2" class="btn-mini">全部展开</button>
       <button id="btnCollapseAll2" class="btn-mini">全部收起</button>
     </div>
+    <div id="histChartControls" class="filter-row chart-controls hidden">
+      <span class="filter-label">指标：</span>
+      <div class="seg" id="chartMetricSeg">
+        <button type="button" class="seg-btn active" data-cmetric="price">售价</button>
+        <button type="button" class="seg-btn" data-cmetric="rating">星级</button>
+        <button type="button" class="seg-btn" data-cmetric="reviews">评论数</button>
+        <button type="button" class="seg-btn" data-cmetric="bsr">小类BSR</button>
+        <button type="button" class="seg-btn" data-cmetric="stock">库存</button>
+      </div>
+      <span class="spacer"></span>
+      <span class="filter-label">商品：</span>
+      <div class="seg" id="chartScopeSeg">
+        <button type="button" class="seg-btn active" data-cscope="all">全部</button>
+        <button type="button" class="seg-btn" data-cscope="own">自有</button>
+        <button type="button" class="seg-btn" data-cscope="compete">竞品</button>
+      </div>
+    </div>
+    <div id="historyChart" class="hidden"></div>
     <div class="table-wrap" id="historyTable"></div>
-    <div class="legend">
+    <div class="legend" id="historyLegend">
       <span class="lg lg-stock">仅剩 N 件（亚马逊页面原话）</span>
       <span class="lg lg-probe">仅剩 N 件（购物车原话）/ 库存 N 件（卖家可售）/ ≥N 件 / 最多 N 件（加购实测）</span>
       <span class="lg lg-limit">限购 N（红字，亚马逊写明的购买数量上限，不是库存）</span>
